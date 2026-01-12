@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+  /* ===== COLORS ===== */
+  --primary-color: #3cb371;       /* Green (Add to Cart / Buttons) */
+  --primary-dark: #2e8b57;
+  --secondary-color: #f4f8f6;     /* Page background */
+  --card-bg: #ffffff;
+  --text-dark: #1f2933;
+  --text-light: #6b7280;
+  --border-color: #e5e7eb;
+  --danger-color: #ef4444;
+  --success-color: #22c55e;
+
+  /* ===== FONT ===== */
+  --font-main: "Poppins", "Segoe UI", sans-serif;
+
+  /* ===== WIDTHS ===== */
+  --container-width: 1200px;
+  --card-width: 220px;
+  --button-width: 120px;
+  --input-width: 100%;
+
+  /* ===== HEIGHTS ===== */
+  --navbar-height: 70px;
+  --card-height: 300px;
+  --button-height: 40px;
+  --input-height: 42px;
+
+  /* ===== PADDING ===== */
+  --padding-xs: 6px;
+  --padding-sm: 10px;
+  --padding-md: 16px;
+  --padding-lg: 24px;
+  --padding-xl: 32px;
+
+  /* ===== MARGIN ===== */
+  --margin-sm: 10px;
+  --margin-md: 20px;
+  --margin-lg: 30px;
+
+  /* ===== BORDER RADIUS ===== */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* ===== SHADOW ===== */
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+html,body{
+    box-sizing: border-box;
+}
+
+#headingImg{
+    width: 50px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+nav{
+    display: flex;
+}
+
+#heading{
+    margin-top: 25px;
+    margin-left: 10px;
+    color: var(--primary-color);
+}
+
+
+a{
+    margin-top: 40px;
+    gap: 32px;
+    margin-left: 5rem; 
+    font-size: medium;
+    font-weight: bold;
+    font-family: sans-serif;
+    text-decoration: none;
+    color:var(--text-dark);
+}
+
+
+.linktag{
+      margin-top: 40px;
+    gap: 32px;
+    margin-left: 15rem; 
+}
+
+
+#cart{
+    margin-top: 33px;
+    margin-left: 8rem;
+
+}
+
+#count{
+    margin-top: 2rem;
+}
+
+
+
+#content-Img{
+    width: 100%;
+    height: min-content;
+    margin-top: 30px;
+}
+
+
+#fresh-Grocery{
+     position: absolute;
+      top: 15rem;
+      left: 29rem;
+      font-size: 4rem;
+      color: var(--border-color);
+      font-weight: bold;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    }
+
+
+
+    #Diliverd{
+         position: absolute;
+         top: 20rem;
+         left: 16rem;
+         font-size: 5rem;
+         color: var(--border-color);
+         font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         font-weight: bolder;
+    }
+
+
+    #ShopNow{
+        position: absolute;
+        top: 29rem;
+        left: 34rem;
+        width: 10rem;
+        height: 3rem;
+        border-radius: 10px;
+        background-color: var(--primary-color);
+        font-size: x-large;
+        font-weight: bold;
+        font-family: sans-serif;
+        color: var(--border-color);
+        outline: none; 
+        border: none;       
+    }
