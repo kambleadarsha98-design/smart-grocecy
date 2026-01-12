@@ -152,3 +152,55 @@ a{
         outline: none; 
         border: none;       
     }
+
+
+
+
+    .box2{
+        margin-top: 30px;
+        margin-left: 10rem;
+        font-size: xx-large;
+        font-weight: 500;
+        font-family: sans-serif;
+        
+       } 
+
+
+       #apple{
+             width: 7rem;
+             margin-top: 30px;
+             margin-left: 50px;
+    }
+
+    #apple-p{
+        margin-left: 50px;
+        font-size: larger;
+        font-weight: bold;
+
+    }
+
+    .product{
+    box-shadow: 0px 5px 4px 2px black;
+    width: 13rem;
+    height: 10rem;
+    border-radius: 9px;
+    margin-top: 30px;
+   
+    }
+
+
+    .div{
+        display: flex;
+        gap: 50px;
+    }
+
+
+
+
+    #broccoli{
+        margin-left: 30px;
+        font-size: x-large;
+        font-weight: bold;
+        
+        
+    }
